@@ -26,12 +26,35 @@
 
 ### 📌 Featured Projects
 
-| Project | What it does | Tech |
-|---------|--------------|------|
-| [hotel-booking-backend](https://github.com/Mk-Khant/hotel-booking-backend) | REST API for hotel room management and bookings, with registration, login and role-based access (admin / customer) | Java 21, Spring Boot, Spring Security, JPA, MySQL |
-| [Balance-Web](https://github.com/Mk-Khant/Balance-Web) | Full-stack personal finance app: income/expense ledger, subscription plans, reports and dashboards. Built with an instructor's guidance | Spring Boot, JWT, PostgreSQL, Docker, React, TypeScript |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Mk-Khant/hotel-booking-backend">🏨 hotel-booking-backend</a></h3>
+      <p>REST API for hotel rooms and bookings, with register / login and admin / customer roles.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+        <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
+        <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" />
+        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Mk-Khant/Balance-Web">💰 Balance-Web</a></h3>
+      <p>Full-stack personal finance app: income / expense ledger, subscription plans, reports and dashboards.<br/><sub><i>Built with an instructor's guidance</i></sub></p>
+      <p>
+        <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
+        <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
+
 
 ### 📊 GitHub Dashboard
 <p align="center">
