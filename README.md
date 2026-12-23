@@ -11,7 +11,7 @@
 ---
 
 ### 👨‍💻 About Me
-- 🎓 B.C.Sc. Computer Science (Myanmar)
+- 🎓 University Of Computer Studies B.C.Sc. Computer Science (Myanmar)
 - 📚 Studying Japanese, JLPT N2
 - 💻 Learning: Spring Security (JWT), JPA, Flyway, Docker, testing (JUnit, Mockito, Testcontainers)
 - 🎯 Goal: Backend developer in Japan
