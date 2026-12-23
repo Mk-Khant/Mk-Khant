@@ -13,13 +13,13 @@
 ### 👨‍💻 About Me
 - 🎓 B.C.Sc. Computer Science (Myanmar)
 - 📚 Studying Japanese, JLPT N2
-- 💻 Learning: Spring Security, JPA, REST API
+- 💻 Learning: Spring Security (JWT), JPA, Flyway, Docker, testing (JUnit, Mockito, Testcontainers)
 - 🎯 Goal: Backend developer in Japan
 - Javaバックエンドエンジニアを目指しています。
 
 ### 🛠 Tech Stack
 <p>
-  <img src="https://skillicons.dev/icons?i=java,spring,hibernate,mysql,postgres,docker,git,react,ts&perline=10" />
+  <img src="https://skillicons.dev/icons?i=java,spring,hibernate,postgres,docker,git,react,ts&perline=10" />
 </p>
 
 ---
@@ -30,12 +30,17 @@
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Mk-Khant/hotel-booking-backend">🏨 hotel-booking-backend</a></h3>
-      <p>REST API for hotel rooms and bookings, with register / login and admin / customer roles.</p>
+      <p>Hotel booking system: JWT login with Admin / Receptionist / Guest roles, availability search by date and guests, booking approval workflow with E-Receipt upload. Covered by unit and Testcontainers integration tests.<br/><sub>Frontend: <a href="https://github.com/Mk-Khant/hotel-booking-frontend">hotel-booking-frontend</a> (React + TypeScript)</sub></p>
       <p>
         <img src="https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
         <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
         <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" />
-        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+        <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+        <img src="https://img.shields.io/badge/Flyway-CC0200?style=flat-square&logo=flyway&logoColor=white" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+        <img src="https://img.shields.io/badge/Testcontainers-23C4B7?style=flat-square" />
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
       </p>
     </td>
     <td width="50%" valign="top">
