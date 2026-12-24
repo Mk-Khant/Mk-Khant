@@ -29,7 +29,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Mk-Khant/hotel-booking-backend">🏨 hotel-booking-backend</a></h3>
+      <h3><a href="https://github.com/Mk-Khant/hotel-booking-backend">🏨 hotel-management-web-app-backend</a></h3>
       <p>Hotel booking system: JWT login with Admin / Receptionist / Guest roles, availability search by date and guests, booking approval workflow with E-Receipt upload. Covered by unit and Testcontainers integration tests.<br/><sub>Frontend: <a href="https://github.com/Mk-Khant/hotel-booking-frontend">hotel-booking-frontend</a> (React + TypeScript)</sub></p>
       <p>
         <img src="https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
