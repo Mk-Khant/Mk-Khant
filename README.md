@@ -11,7 +11,7 @@
 ---
 
 ### 👨‍💻 About Me
-- 🎓 University Of Computer Studies B.C.Sc. Computer Science (Myanmar)
+- 🎓 B.C.Sc. Computer Science (Myanmar)
 - 📚 Studying Japanese, JLPT N2
 - 💻 Learning: Spring Security (JWT), JPA, Flyway, Docker, testing (JUnit, Mockito, Testcontainers)
 - 🎯 Goal: Backend developer in Japan
@@ -29,8 +29,8 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Mk-Khant/hotel-booking-backend">🏨 hotel-management-web-app-backend</a></h3>
-      <p>Hotel booking system: JWT login with Admin / Receptionist / Guest roles, availability search by date and guests, booking approval workflow with E-Receipt upload. Covered by unit and Testcontainers integration tests.<br/><sub>Frontend: <a href="https://github.com/Mk-Khant/hotel-booking-frontend">hotel-booking-frontend</a> (React + TypeScript)</sub></p>
+      <h3><a href="https://github.com/Mk-Khant/hotel-management-web-app-backend">🏨 hotel-management-web-app</a></h3>
+      <p>Hotel booking system: JWT login with Admin / Receptionist / Guest roles, availability search by date and guests, booking approval workflow with E-Receipt upload. Covered by unit and Testcontainers integration tests.<br/><sub>🔗 <a href="https://hotel-management-web-app-frontend.onrender.com">Live demo</a> (free tier, first load may take 1-2 min) · Backend: <a href="https://github.com/Mk-Khant/hotel-management-web-app-backend">hotel-management-web-app-backend</a> · Frontend: <a href="https://github.com/Mk-Khant/hotel-management-web-app-frontend">hotel-management-web-app-frontend</a> (React + TypeScript)</sub></p>
       <p>
         <img src="https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
         <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
